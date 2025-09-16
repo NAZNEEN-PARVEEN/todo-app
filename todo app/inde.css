@@ -1,0 +1,141 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #121212; /* black/dark background */
+  color: #fff;
+}
+
+.container {
+  background: #1e1e1e; /* dark gray card */
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  width: 400px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #f5f5f5;
+  letter-spacing: 1px;
+}
+
+.input {
+  width: 70%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  margin-right: 5px;
+  background: #2a2a2a;
+  color: #fff;
+}
+
+.input::placeholder {
+  color: #bbb;
+}
+
+.add {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #6c63ff; /* violet */
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.add:hover {
+  background: #574bff;
+}
+
+ul {
+  list-style: none;
+  margin-top: 20px;
+  padding: 0;
+}
+
+li {
+  background: #2a2a2a;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+li:hover {
+  background: #333;
+}
+
+button.edit {
+  background: #2196f3;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  margin-right: 8px;
+  transition: 0.3s;
+}
+
+button.edit:hover {
+  background: #0b7dda;
+}
+
+button.delete {
+  background: #e63946;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button.delete:hover {
+  background: #d62828;
+}
+
+
+
+.container::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(270deg, #00f, #0ff, #0044ff, #00f, #0ff);
+  border-radius: 15px;
+  z-index: -1;
+  background-size: 600% 600%;  /* aur bada size */
+  animation: borderMove 6s linear infinite; /* fast animation */
+}
+
+@keyframes borderMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
